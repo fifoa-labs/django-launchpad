@@ -1347,18 +1347,18 @@ interface, including:
 
 ## Supported Versions
 
-| Python | Django 5.2 | Django 6.0 |
-|---|---:|---:|
-| 3.11 | Yes | No |
-| 3.12 | Yes | Yes |
-| 3.13 | Yes | Yes |
-| 3.14 | Yes | Yes |
+| Python | Django 5.2 | Django 6.0 | Django 6.1 |
+|---|---:|---:|---:|
+| 3.11 | Yes | No | No |
+| 3.12 | Yes | Yes | Yes |
+| 3.13 | Yes | Yes | Yes |
+| 3.14 | Yes | Yes | Yes |
 
 Package metadata currently allows:
 
 ```text
 Python >= 3.11
-Django >= 5.2, < 6.1
+Django >= 5.2, < 6.2
 ```
 
 ---
