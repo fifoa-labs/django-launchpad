@@ -1,6 +1,6 @@
 [project]
 name = "django-launchpad"
-version = "0.2.1"
+version = "0.2.2"
 description = "Renderer-independent navigation and application launchpads for Django."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -22,6 +22,7 @@ classifiers = [
     "Framework :: Django",
     "Framework :: Django :: 5.2",
     "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
@@ -37,7 +38,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "Django>=5.2,<6.1",
+    "Django>=5.2,<6.2",
 ]
 
 [project.urls]
